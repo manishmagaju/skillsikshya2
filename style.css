@@ -1,0 +1,272 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+.navbar {
+  width: 100%;
+  height: 80px;
+  background-color: #ffffff;
+  padding: 15px 108px;
+}
+
+.nav-container {
+  height: 50px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.nav-logo-img {
+  width: 135px;
+  height: 50px;
+}
+
+.nav-links {
+  width: 429px;
+  height: 44px;
+  display: flex;
+  justify-content: space-around;
+  list-style: none;
+  align-items: center;
+}
+
+.nav-button {
+  width: 168px;
+  height: 50px;
+  background-color: #082d4a;
+  color: #ffffff;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* hero-section--------------------------------------------*/
+
+.hero-section {
+  width: 100%;
+
+  height: 789px;
+  background-image: url(images/heroimg.jpg);
+  background-size: cover;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding-left: 108px;
+  padding-right: 108px;
+}
+
+.hero-container {
+  width: 1224px;
+  height: 322px;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.hero-title {
+  width: 705px;
+  height: 220px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+span.hero-span {
+  color: #ff785a;
+  text-decoration: underline;
+}
+
+p.hero-description {
+  color: #b6b8b9;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+h1.hero-title-text {
+  width: 705px;
+  height: 180px;
+  font-size: 52px;
+  display: flex;
+  flex-direction: column;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+img.hero-button {
+  width: 238px;
+  height: 70px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 19px;
+}
+
+/* story-section----------------------------------------------------- */
+section.story-section {
+  width: 100%;
+  height: 738px;
+  background-color: #ffffff;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding-left: 108px;
+  padding-right: 108px;
+}
+
+.story-content {
+  width: 1224px;
+  height: 558px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  row-gap: 30px;
+  column-gap: 30px;
+}
+
+h3.showcase-title-text {
+  width: 1224px;
+  height: 56px;
+  text-align: center;
+  font-size: 48px;
+  font-weight: 500;
+}
+
+span.showcase-highlight {
+    color: #FF785A;
+    text-decoration: underline;
+}
+
+.story-content-container {
+    width: 1224px;
+    height: 472px;
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+}
+
+img.story-image-headmassage{
+    height: 472px;
+    width: 496px;
+}
+
+.story-description {
+    width: 704px;
+    height: 472px;
+}
+
+
+/* footer section------------------------------------------ */
+.footer-section {
+  width: 100%;
+  height: 532px;
+  background-color: #082d4a;
+  display: flex;
+}
+
+.footer-container {
+  width: 100%;
+  max-width: 1223px;
+  height: 292px;
+  margin: 120px auto;
+  color: #ffffff;
+}
+
+.footer-column {
+  width: 1223px;
+  height: 208px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.footer-img {
+  height: 60px;
+  width: 165.81px;
+}
+
+.footer-contactus {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 182px;
+  height: 208px;
+}
+
+.contactus-text {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.footer-title-text {
+  width: 116px;
+  height: 28px;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.footer-contactus-items {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  list-style: none;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.footer-services-items {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  list-style: none;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.footer-service {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.footer-icons {
+  width: 169px;
+  height: 24px;
+  color: #ff785a;
+}
+.footer-icons i {
+  font-size: 20px;
+}
+
+.footer-logos {
+  width: 196px;
+  height: 174.03px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+p.footer-logos-title {
+  font-size: 22px;
+  font-weight: 500;
+}
+
+p.footer-copyright-description {
+  width: 1224px;
+  height: 44px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-end;
+  border-top: solid #d1d3dc;
+  font-size: 14px;
+  align-content: flex-end;
+}
